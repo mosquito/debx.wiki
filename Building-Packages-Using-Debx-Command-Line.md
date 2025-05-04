@@ -303,4 +303,4 @@ When building Debian packages with the debx command line:
 
 The debx command line interface provides a simple yet powerful way to create Debian packages without requiring external tools or writing Python code. It's especially useful for quick packaging tasks and automation scripts.
 
-For more complex packaging needs, you might want to use the Debx Python library directly.
+For more complex packaging needs, you might want to [use the Debx Python library directly](./Building-Packages-Using-Debx-as-a-Library).
