@@ -360,4 +360,4 @@ When building Debian packages with Debx, follow these best practices:
 
 Debx provides a simple, pure-Python way to create Debian packages programmatically. By using the DebBuilder and Deb822 classes, you can easily create, manipulate, and build Debian packages without requiring external tools.
 
-For more complex packaging needs, consider using the command-line interface provided by Debx or explore more advanced Debian packaging tools like dpkg-deb or debhelper.
+For more complex packaging needs, consider [using the command-line interface provided by Debx](./Building-Packages-Using-Debx-Command-Line).
