@@ -10,5 +10,5 @@ Debx is a Python library for creating, reading, and manipulating Debian package 
 
 ## Documentation
 
-- [[Building Packages Using Debx Command Line](./Building-Packages-Using-Debx-Command-Line)](./Building-Packages-Using-Debx-Command-Line)
-- [[Building Packages Using Debx as a Library](./Building-Packages-Using-Debx-as-a-Library)](./Building-Packages-Using-Debx-as-a-Library)
+- [Building Packages Using Debx Command Line](./Building-Packages-Using-Debx-Command-Line)
+- [Building Packages Using Debx as a Library](./Building-Packages-Using-Debx-as-a-Library)
