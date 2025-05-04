@@ -1,5 +1,3 @@
-# Building Packages Using Debx as a Library
-
 Debx is a Python library for creating, reading, and manipulating Debian package files. It provides a simple, pure-Python implementation with no external dependencies, making it easy to integrate into your projects. This wiki page will guide you through the process of building Debian packages programmatically using the Debx library.
 
 ## Installation
